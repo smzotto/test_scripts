@@ -1,0 +1,19 @@
+How to Use:
+1) Create a folder (e.g., json_files/) and place your .json or .txt files inside it.
+2) Update the script variables:
+INPUT_FOLDER
+URL
+OUTPUT_LOG
+
+3) Make the script executable:
+chmod +x send_json.sh
+
+4) Run it:
+./send_json.sh
+
+⭐ Notes & Options
+If your server requires a token or auth header, add:
+-H "Authorization: Bearer YOUR_TOKEN"
+
+If files might include spaces, the script already handles them correctly.
+Logs include timestamps, filenames, status codes, and response bodies.
